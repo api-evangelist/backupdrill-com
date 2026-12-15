@@ -72,13 +72,32 @@ BackupDrill provides automated backup and restore‑drill services for Supabase 
 
 Everything profiled for BackupDrill is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/backupdrill-com/](https://apis.io/providers/backupdrill-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [BackupDrill API](https://apis.io/apis/backupdrill-com/backupdrill-api/) — BackupDrill provides a Drill Status API returning the latest restore drill result as JSON.
+- [BackupDrill API](https://apis.io/apis/backupdrill-com/backupdrill-com-api/) — BackupDrill API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-15); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [GetApiV1DrillStatusTokenResponse](https://apis.io/schemas/backupdrill-com/backupdrill-com-get-api-v1-drill-status-token-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Backupdrill Com Context](https://apis.io/jsonld/backupdrill-com/backupdrill-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [BackupDrill API Rules](https://apis.io/rules/backupdrill-com/backupdrill-com-rules/)
 
 #### Security (2)
 
@@ -100,6 +119,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://backupdrill.com)
 - [Documentation](https://backupdrill.com/docs/drill-status-api)
 - [Getting started](https://backupdrill.com/docs/quickstart)
+- [API reference](https://backupdrill.com/docs/drill-status-api)
 - [Pricing](https://backupdrill.com/pricing)
 - [Changelog](https://backupdrill.com/changelog)
 - [Terms of service](https://backupdrill.com/terms)
@@ -107,33 +127,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 27.8** — thin · rubric 0.30.0 · scored 2026-12-15
+**Kin Score 52.0** — developing · rubric 0.27.0 · scored 2026-12-15
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 14.3 |
+| Discoverability | 57.1 |
+| Contract quality | 47.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 15.8 |
 | Developer ergonomics | 47.6 |
-| Access clarity | 51.1 |
+| Access clarity | 60.0 |
 
-**Agent readiness 5.5** — agent-aware
+**Agent readiness 23.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
+| Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -142,14 +162,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | — |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
-| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/backupdrill-com/](https://apis.io/providers/backupdrill-com/).
 
