@@ -66,7 +66,7 @@
 
 BackupDrill provides automated backup and restore‑drill services for Supabase databases and storage. It stores backups in its own storage or your cloud bucket, runs scheduled restore drills to verify recoverability, and offers a free tier with basic backups plus paid plans with more frequent snapshots, longer retention, and CLI tools. The service includes Prometheus metrics and a MIT‑licensed command‑line interface for managing backups and drills.
 
-**Areas:** backup · storage · supabase · backups · restore-drills
+**Areas:** Backup · Storage · Supabase · Backups · Restore Drills
 
 ## BackupDrill on APIs.io
 
@@ -80,10 +80,11 @@ Everything profiled for BackupDrill is published on APIs.io rather than in this 
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [BackupDrill Authentication](https://apis.io/security/backupdrill-com/backupdrill-com-authentication/)
 - [BackupDrill Domain Security](https://apis.io/security/backupdrill-com/backupdrill-com-domain-security/)
 
 #### Plans and pricing (1)
@@ -106,7 +107,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 22.6** — emerging · rubric 0.30.0 · scored 2026-12-10
+**Kin Score 27.8** — thin · rubric 0.30.0 · scored 2026-12-15
 
 | Facet | Score |
 |---|---|
@@ -114,10 +115,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 14.3 |
-| Developer ergonomics | 28.6 |
-| Access clarity | 48.5 |
+| Developer ergonomics | 47.6 |
+| Access clarity | 51.1 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 5.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -125,7 +126,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | — |
+| Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -148,7 +149,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/backupdrill-com/](https://apis.io/providers/backupdrill-com/).
 
